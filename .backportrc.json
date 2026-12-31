@@ -1,0 +1,7 @@
+{
+  "upstream": "satesferix0x/bp-lab",
+  "targetBranches": ["7.x"],
+  "targetBranchChoices": ["7.x"],
+  "targetPRLabels": ["backport"],
+  "branchLabelMapping": { "^v7.14.0$": "7.x" }
+}
