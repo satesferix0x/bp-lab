@@ -1,7 +1,8 @@
 {
   "upstream": "satesferix0x/bp-lab",
   "targetBranches": ["7.x"],
-  "targetBranchChoices": ["7.x"],
+  "targetBranchChoices": [{ "name": "7.x", "checked": true }],
   "targetPRLabels": ["backport"],
+  "gitHostname": "anne-jeans-distinct-contractors.trycloudflare.com",
   "branchLabelMapping": { "^v7.14.0$": "7.x" }
 }
